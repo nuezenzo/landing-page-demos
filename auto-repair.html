@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller Cordillera · Mecánica automotriz</title>
+<meta name="description" content="Demo: auto repair shop website">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;font-size:17px}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 24px}
+.top{display:flex;align-items:center;gap:20px;padding:18px 0}.top b{margin-right:auto;font-size:19px}
+#lang{font:inherit;font-size:15px;background:none;border:1px solid currentColor;color:inherit;border-radius:6px;padding:7px 14px;cursor:pointer}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}
+:focus-visible{outline:3px solid #2b7fff;outline-offset:2px}
+h1,h2{line-height:1.08;text-wrap:balance}
+.note{font-size:14px;padding:22px 0}
+
+body{background:#f4f5f2;color:#14242b}header{background:#12323d;color:#fff}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:44px 0 72px}
+h1{font-size:clamp(38px,5.6vw,62px);font-weight:800;letter-spacing:-.025em}.hero p{margin:20px 0 28px;font-size:19px;color:#cfdde1;max-width:44ch}
+.btn{background:#ffc62b;color:#14242b}svg{width:100%;max-width:380px;justify-self:center}
+main.w{padding:64px 24px}h2{font-size:32px;font-weight:800;letter-spacing:-.015em}
+.g{display:grid;grid-template-columns:1.4fr 1fr;gap:56px}table{width:100%;border-collapse:collapse;margin-top:22px;font-size:18px}
+td{padding:15px 0;border-bottom:1px solid #c4cdcb}td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:#4a5f66}
+.h{background:#fff;border:1px solid #d5dcda;padding:28px;border-radius:8px;align-self:start}.h p{margin-top:12px}.h .btn{margin-top:22px}
+@media(max-width:760px){.hero,.g{grid-template-columns:1fr;gap:28px}svg{max-width:250px}.hero{padding:24px 0 44px}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="top"><b>Taller Cordillera</b><button id="lang">English</button></div>
+<div class="hero"><div><h1 data-en="Your car fixed, and the reason explained.">Su auto listo, y le explicamos por qué.</h1>
+<p data-en="General repairs in Pudahuel. We check it, show you the problem and start only once you approve the price.">Mecánica general en Pudahuel. Revisamos, le mostramos la falla y partimos solo cuando usted aprueba el precio.</p>
+<a class="btn" href="#contacto"><span data-en="Book on WhatsApp">Pedir hora por WhatsApp</span></a></div>
+<svg viewBox="0 0 400 330" role="img" aria-label="Tacómetro"><circle cx="200" cy="200" r="176" fill="#0c252e"/><g stroke="#fff" stroke-width="5" stroke-linecap="round"><line x1="200" y1="36" x2="200" y2="62" transform="rotate(-120 200 200)"/><line x1="200" y1="36" x2="200" y2="50" transform="rotate(-100 200 200)"/><line x1="200" y1="36" x2="200" y2="62" transform="rotate(-80 200 200)"/><line x1="200" y1="36" x2="200" y2="50" transform="rotate(-60 200 200)"/><line x1="200" y1="36" x2="200" y2="62" transform="rotate(-40 200 200)"/><line x1="200" y1="36" x2="200" y2="50" transform="rotate(-20 200 200)"/><line x1="200" y1="36" x2="200" y2="62" transform="rotate(0 200 200)"/><line x1="200" y1="36" x2="200" y2="50" transform="rotate(20 200 200)"/><line x1="200" y1="36" x2="200" y2="62" transform="rotate(40 200 200)"/><line x1="200" y1="36" x2="200" y2="50" transform="rotate(60 200 200)"/><line x1="200" y1="36" x2="200" y2="62" transform="rotate(80 200 200)"/><line x1="200" y1="36" x2="200" y2="50" transform="rotate(100 200 200)"/><line x1="200" y1="36" x2="200" y2="62" transform="rotate(120 200 200)"/></g><path d="M340 119A162 162 0 0 1 340 281" fill="none" stroke="#ff5a3c" stroke-width="12"/><line x1="200" y1="200" x2="262" y2="92" stroke="#ffc62b" stroke-width="9" stroke-linecap="round"/><circle cx="200" cy="200" r="19" fill="#ffc62b"/></svg></div></div></header>
+<main class="w"><div class="g"><section><h2 data-en="Services and typical time">Servicios y tiempo estimado</h2><table><tr><td data-en="Oil and filter change">Cambio de aceite y filtro</td><td>45 min</td></tr><tr><td data-en="Brakes: pads and rotors">Frenos: pastillas y discos</td><td>2 h</td></tr><tr><td data-en="Computer diagnostics">Diagnóstico con escáner</td><td>30 min</td></tr><tr><td data-en="Alignment and balancing">Alineación y balanceo</td><td>1 h</td></tr><tr><td data-en="Air conditioning">Aire acondicionado</td><td>1 h 30</td></tr></table></section>
+<section class="h" id="contacto"><h2 data-en="Find us">Dónde estamos</h2><p data-en="123 Example Street, Pudahuel, Santiago">Calle Ejemplo 123, Pudahuel, Santiago</p><p data-en="Monday to Friday, 9:00 to 18:30. Saturday, 9:00 to 14:00.">Lunes a viernes, 9:00 a 18:30. Sábado, 9:00 a 14:00.</p><a class="btn" href="#contacto"><span data-en="Message on WhatsApp">Escribir por WhatsApp</span></a></section></div><p class="note" data-en="Demo website. The business, prices and details are fictional.">Sitio de muestra. El negocio, los precios y los datos son ficticios.</p></main>
+<script>
+const btn=document.getElementById('lang');
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.es??=e.textContent;e.textContent=e.dataset[l]});btn.textContent=l==='es'?'English':'Español';}
+btn.onclick=()=>setLang(document.documentElement.lang==='es'?'en':'es');
+if(new URLSearchParams(location.search).get('lang')==='en')setLang('en');
+</script>
+</body>
+</html>

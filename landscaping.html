@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verde Sur Landscaping</title>
+<meta name="description" content="Demo: landscaping company website">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;font-size:17px}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 24px}
+.top{display:flex;align-items:center;gap:20px;padding:18px 0}.top b{margin-right:auto;font-size:19px}
+#lang{font:inherit;font-size:15px;background:none;border:1px solid currentColor;color:inherit;border-radius:6px;padding:7px 14px;cursor:pointer}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}
+:focus-visible{outline:3px solid #2b7fff;outline-offset:2px}
+h1,h2{line-height:1.08;text-wrap:balance}
+.note{font-size:14px;padding:22px 0}
+
+body{background:#fff;color:#16301f}header{background:#cfe6f2}.hero{padding:40px 0 0;position:relative}
+h1{font-size:clamp(38px,6vw,68px);font-weight:700;letter-spacing:-.03em;max-width:15ch}.hero p{font-size:19px;margin:20px 0 26px;max-width:48ch}.btn{background:#16301f;color:#fff}
+.hills{display:block;width:100%;height:230px;margin-top:20px}
+main.w{padding:60px 24px 0}h2{font-size:34px;font-weight:700;letter-spacing:-.02em;max-width:22ch}
+.y{display:grid;grid-template-columns:repeat(4,1fr);margin:30px 0 56px}.s{padding:24px 20px 34px}.s p{margin-top:8px;font-size:16px}h3{font-size:21px}
+.s0{background:#dcefb8}.s1{background:#f9dd7c}.s2{background:#efb27a}.s3{background:#d5dfe4}
+.q{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap;border-top:2px solid #16301f;padding-top:28px}
+@media(max-width:760px){.y{grid-template-columns:1fr 1fr}.hills{height:130px}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="top"><b>Verde Sur</b><button id="lang">English</button></div>
+<div class="hero"><h1 data-en="A yard that looks cared for all year.">Un jardín cuidado todo el año.</h1><p data-en="Lawn care, pruning and garden design for homes and businesses. Free visit and estimate.">Corte de césped, poda y diseño de jardines para casas y negocios. Visita y presupuesto sin costo.</p><a class="btn" href="#cotizar"><span data-en="Get a free estimate">Pedir presupuesto</span></a></div></div>
+<svg class="hills" viewBox="0 0 1200 230" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120C200 20 380 60 600 110S1000 40 1200 90V230H0Z" fill="#9cc56b"/><path d="M0 170C260 80 500 180 760 140S1080 110 1200 150V230H0Z" fill="#5d9a45"/><path d="M0 210C300 150 620 220 900 185S1120 180 1200 195V230H0Z" fill="#2f6b34"/></svg></header>
+<main class="w"><h2 data-en="What we do each season">Lo que hacemos en cada estación</h2><div class="y"><div class="s s0"><h3 data-en="Spring">Primavera</h3><p data-en="Planting, feeding and first pruning">Siembra, abono y primera poda</p></div><div class="s s1"><h3 data-en="Summer">Verano</h3><p data-en="Weekly mowing and irrigation checks">Corte semanal y revisión de riego</p></div><div class="s s2"><h3 data-en="Fall">Otoño</h3><p data-en="Leaf removal and lawn aeration">Retiro de hojas y aireado del césped</p></div><div class="s s3"><h3 data-en="Winter">Invierno</h3><p data-en="Tree pruning and general cleanup">Poda de árboles y limpieza general</p></div></div>
+<div class="q" id="cotizar"><div><h2 data-en="Tell us about your yard">Cuéntenos cómo es su jardín</h2><p data-en="We reply Monday to Saturday, 8:00 to 18:00.">Respondemos de lunes a sábado, 8:00 a 18:00.</p></div><a class="btn" href="#cotizar"><span data-en="Send a message">Enviar mensaje</span></a></div><p class="note" data-en="Demo website. The business, prices and details are fictional.">Sitio de muestra. El negocio, los precios y los datos son ficticios.</p></main>
+<script>
+const btn=document.getElementById('lang');
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.es??=e.textContent;e.textContent=e.dataset[l]});btn.textContent=l==='es'?'English':'Español';}
+btn.onclick=()=>setLang(document.documentElement.lang==='es'?'en':'es');
+if(new URLSearchParams(location.search).get('lang')==='en')setLang('en');
+</script>
+</body>
+</html>

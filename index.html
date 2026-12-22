@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enzo Núñez · Páginas web para negocios</title>
+<meta name="description" content="Small business website demos by Enzo Núñez">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;font-size:17px}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 24px}
+.top{display:flex;align-items:center;gap:20px;padding:18px 0}.top b{margin-right:auto;font-size:19px}
+#lang{font:inherit;font-size:15px;background:none;border:1px solid currentColor;color:inherit;border-radius:6px;padding:7px 14px;cursor:pointer}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}
+:focus-visible{outline:3px solid #2b7fff;outline-offset:2px}
+h1,h2{line-height:1.08;text-wrap:balance}
+.note{font-size:14px;padding:22px 0}
+
+body{background:#fff;color:#1b1b1f}h1{font-size:clamp(34px,5vw,54px);font-weight:750;letter-spacing:-.03em;max-width:18ch;margin-top:40px}
+.in{font-size:19px;margin:18px 0 44px;max-width:56ch}.c{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.c a{text-decoration:none}.c img{width:100%;height:auto;display:block;border:1px solid #d9d9de;border-radius:6px}.c h2{font-size:20px;margin:14px 0 0}
+.c a:hover h2{text-decoration:underline}.g{margin:48px 0 10px}@media(max-width:760px){.c{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="w"><div class="top"><b>Enzo Núñez</b><button id="lang">English</button></div>
+<h1 data-en="Simple websites for local businesses">Páginas web simples para negocios locales</h1><p class="in" data-en="Three sample sites in Spanish and English. They work on phones, load fast and take customers straight to contacting you.">Tres sitios de muestra, en español e inglés. Se ven bien en el celular, cargan rápido y llevan al cliente directo a escribirle.</p>
+<div class="c"><a href="auto-repair.html"><img src="screenshots/auto-repair.png" alt="" width="1280" height="800"><h2 data-en="Auto repair shop">Taller mecánico</h2></a><a href="barbershop.html"><img src="screenshots/barbershop.png" alt="" width="1280" height="800"><h2 data-en="Barbershop">Barbería</h2></a><a href="landscaping.html"><img src="screenshots/landscaping.png" alt="" width="1280" height="800"><h2 data-en="Landscaping company">Jardinería</h2></a></div><p class="g"><a href="https://github.com/nuezenzo">github.com/nuezenzo</a></p><p class="note" data-en="The businesses, prices and details in these samples are fictional.">Los negocios, precios y datos de estas muestras son ficticios.</p></div>
+<script>
+const btn=document.getElementById('lang');
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.es??=e.textContent;e.textContent=e.dataset[l]});btn.textContent=l==='es'?'English':'Español';}
+btn.onclick=()=>setLang(document.documentElement.lang==='es'?'en':'es');
+if(new URLSearchParams(location.search).get('lang')==='en')setLang('en');
+</script>
+</body>
+</html>

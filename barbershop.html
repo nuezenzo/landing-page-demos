@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barbería Esquina Norte</title>
+<meta name="description" content="Demo: barbershop website">
+<style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;font-size:17px}
+a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 24px}
+.top{display:flex;align-items:center;gap:20px;padding:18px 0}.top b{margin-right:auto;font-size:19px}
+#lang{font:inherit;font-size:15px;background:none;border:1px solid currentColor;color:inherit;border-radius:6px;padding:7px 14px;cursor:pointer}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}
+:focus-visible{outline:3px solid #2b7fff;outline-offset:2px}
+h1,h2{line-height:1.08;text-wrap:balance}
+.note{font-size:14px;padding:22px 0}
+
+body{background:#f7e9d7;color:#2a1512}.pole{height:22px;background:repeating-linear-gradient(115deg,#c0272d 0 34px,#fff 34px 68px,#1d3f8f 68px 102px,#fff 102px 136px)}
+.hero{padding:60px 0 64px;text-align:left}h1{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:clamp(46px,10.2vw,124px);line-height:.94;letter-spacing:-.03em;color:#c0272d}
+.hero p{font-size:20px;margin:26px 0;max-width:46ch}.btn{background:#2a1512;color:#f7e9d7}
+.menu{background:#c0272d;color:#fff3e4;padding:64px 0}.menu .w{display:grid;grid-template-columns:1fr 1.7fr;gap:48px}h2{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;font-size:34px}
+ul{list-style:none;padding:0;font-size:21px}li{display:flex;align-items:baseline;gap:12px;padding:11px 0}li i{flex:1;border-bottom:2px dotted #f0a9a0}li span:last-child{font-weight:700;font-variant-numeric:tabular-nums}
+.f{display:flex;gap:56px;flex-wrap:wrap;padding:52px 0 10px}.f p{margin-top:8px}
+@media(max-width:760px){.menu .w{grid-template-columns:1fr;gap:20px}ul{font-size:18px}.hero{padding:36px 0 44px}}
+</style>
+</head>
+<body>
+<div class="pole"></div><header class="w"><div class="top"><b>Esquina Norte</b><button id="lang">English</button></div>
+<div class="hero"><h1 data-en="Good cuts, no rush.">Buen corte, sin apuro.</h1><p data-en="A neighborhood barbershop in Cerro Navia. Pick your time, walk in and take a seat.">Barbería de barrio en Cerro Navia. Elija su hora, llegue y siéntese: lo atendemos al tiro.</p>
+<a class="btn" href="#hora"><span data-en="Book a time">Reservar hora</span></a></div></header>
+<section class="menu"><div class="w"><h2 data-en="Prices">Precios</h2><ul><li><span data-en="Classic cut">Corte clásico</span><i></i><span>$9.000</span></li><li><span data-en="Skin fade">Degradado</span><i></i><span>$11.000</span></li><li><span data-en="Cut and beard">Corte y barba</span><i></i><span>$15.000</span></li><li><span data-en="Hot towel beard trim">Barba con toalla caliente</span><i></i><span>$8.000</span></li><li><span data-en="Kids cut">Corte niño</span><i></i><span>$7.500</span></li></ul></div></section>
+<main class="w"><div class="f" id="hora"><section><h2 data-en="Hours">Horario</h2><p data-en="Monday to Saturday, 11:00 to 20:00">Lunes a sábado, 11:00 a 20:00</p></section><section><h2 data-en="Address">Dirección</h2><p data-en="456 Example Avenue, Cerro Navia">Avenida Ejemplo 456, Cerro Navia</p></section></div><p class="note" data-en="Demo website. The business, prices and details are fictional.">Sitio de muestra. El negocio, los precios y los datos son ficticios.</p></main>
+<script>
+const btn=document.getElementById('lang');
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.es??=e.textContent;e.textContent=e.dataset[l]});btn.textContent=l==='es'?'English':'Español';}
+btn.onclick=()=>setLang(document.documentElement.lang==='es'?'en':'es');
+if(new URLSearchParams(location.search).get('lang')==='en')setLang('en');
+</script>
+</body>
+</html>
