@@ -36,7 +36,7 @@ button,input,select{font:inherit;color:inherit}
 h1{font-size:clamp(42px,4.25vw,76px);line-height:1}
 .open-text p{max-width:38ch;font-size:19px}
 .open-text p+p{margin-top:12px}
-.open img{width:100%;height:100%;object-fit:cover;object-position:24% 50%}
+.open img{width:100%;height:0;min-height:100%;object-fit:cover;object-position:24% 50%}
 
 /* dates */
 .dates{background:var(--hondo);color:#fff;padding-top:26px;padding-bottom:28px}
@@ -122,13 +122,14 @@ h1{font-size:clamp(42px,4.25vw,76px);line-height:1}
 .wa-ico svg{width:34px}
 .wa-tip{display:none}
 
+@media(min-width:901px){.dates{padding-right:max(var(--gap),104px)}}
 @media(max-width:900px){
   body{font-size:17px}
   .head{flex-wrap:wrap;gap:10px 20px}
   .head nav{order:3;width:100%;justify-content:space-between;gap:12px}
   .open{grid-template-columns:1fr;min-height:0}
   .open-text{padding:18px var(--gap) 30px;gap:18px}
-  .open img{height:62vw;max-height:460px}
+  .open img{height:62vw;min-height:0;max-height:460px}
   .dates form{grid-template-columns:repeat(2,minmax(0,1fr))}
   .dates form label:nth-of-type(3),.dates .btn{grid-column:1/-1}
   .plan-top,.plan-grid,.tub,.road-grid{grid-template-columns:minmax(0,1fr)}
