@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://images.unsplash.com">
 <link rel="stylesheet" href="css/fonts-marsden.css">
 <link rel="stylesheet" href="css/marsden.css">
-<link rel="stylesheet" href="css/custom.css">
+<link rel="stylesheet" href="css/custom.css?v=2">
 </head>
 <body class="garden" data-pack="forest">
 <nav class="nav"><div class="wrap"><a class="brand" href="#top"><i></i>Verde Sur</a>
@@ -23,8 +23,11 @@
 <div class="hoursbox"><div class="status" id="status"></div><table><tr data-days="1,2,3,4,5"><td data-en="Monday to Friday">Lunes a viernes</td><td data-en="7:00 to 18:00">7:00 a 18:00</td></tr><tr data-days="6"><td data-en="Saturday">Sábado</td><td data-en="8:00 to 14:00">8:00 a 14:00</td></tr><tr data-days="0"><td data-en="Sunday">Domingo</td><td data-en="Closed">Cerrado</td></tr></table></div></div>
 <form class="qform" id="waForm"><h2 data-en="Get your estimate">Pida su presupuesto</h2><p data-en="Fill this in and we set up the visit.">Complete esto y coordinamos la visita.</p><div><label for="f1"><span data-en="Your name">Su nombre</span></label><input id="f1" autocomplete="name" required></div><div class="two"><div><label for="f2"><span data-en="Neighborhood or ZIP code">Barrio o código postal</span></label><input id="f2" required></div><div><label for="f3"><span data-en="What you need">Qué necesita</span></label><select id="f3"><option data-en="Lawn care">Corte de césped</option><option data-en="Trimming">Poda</option><option data-en="Design or patio">Diseño o patio</option><option data-en="General cleanup">Limpieza general</option></select></div></div><div><label for="f4"><span data-en="What your yard is like">Cómo es su jardín</span></label><textarea id="f4" placeholder="Patio de 300 m² con dos árboles" data-en-ph="Front and back yard, two oak trees"></textarea></div><button class="btn" type="submit"><span data-en="Send on WhatsApp">Enviar por WhatsApp</span></button><p class="fnote" data-en="WhatsApp opens with your message written. You check it and send it.">Se abre WhatsApp con el mensaje escrito. Usted lo revisa y lo envía.</p></form></section><footer class="foot"><div class="wrap"><div class="foot-grid"><div><a class="brand" href="#top"><i></i>Verde Sur</a><p class="fabout" data-en="Lawn care and landscaping crew in San Antonio, Texas.">Cuadrilla de jardinería y paisajismo en San Antonio, Texas.</p></div>
 <div><h4 data-en="Contact">Contacto</h4><p class="fcontact"><b>(210) 555-0168</b><br>jardines@example.com<br>45 Example St, San Antonio, Texas</p></div></div><div class="foot-bot"><span data-en="Demo site for a fictional business, adapted by &lt;a href=&quot;https://github.com/nuezenzo&quot;&gt;Enzo Núñez&lt;/a&gt;. Base design: &lt;a href=&quot;https://github.com/mikesmithdesign/marsden-lite&quot;&gt;Mike Smith Design&lt;/a&gt;. Photos: Unsplash.">Sitio de muestra de un negocio ficticio, adaptado por <a href="https://github.com/nuezenzo">Enzo Núñez</a>. Diseño base: <a href="https://github.com/mikesmithdesign/marsden-lite">Mike Smith Design</a>. Fotos: Unsplash.</span></div></div></footer><div class="lightbox" aria-hidden="true"><img src="data:," alt=""></div><a class="callbar" href="tel:+12105550168"><span data-en="Call now">Llamar ahora</span></a>
-<script>const HOURS={0:null,1:[7,18],2:[7,18],3:[7,18],4:[7,18],5:[7,18],6:[8,14]};const CL=[["San Antonio, Texas","Santiago"],["45 Example St","Calle Ejemplo 45"],["(210) 555-0168","+56 9 0000 0000"],["código postal","comuna"]];window.HOURS=HOURS;window.CL=CL;</script>
+<script>
+/* Número de WhatsApp del negocio: código de país y dígitos, sin + ni espacios. Ej: '13055551234' */
+window.WHATSAPP='';
+const HOURS={0:null,1:[7,18],2:[7,18],3:[7,18],4:[7,18],5:[7,18],6:[8,14]};const CL=[["San Antonio, Texas","Santiago"],["45 Example St","Calle Ejemplo 45"],["(210) 555-0168","+56 9 0000 0000"],["código postal","comuna"]];window.HOURS=HOURS;window.CL=CL;</script>
 <script src="js/lenis.min.js"></script>
-<script src="js/site.js"></script>
+<script src="js/site.js?v=2"></script>
 </body>
 </html>

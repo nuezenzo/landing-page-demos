@@ -1,35 +1,12 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Enzo Núñez · Páginas web para negocios</title>
-<meta name="description" content="Small business website demos by Enzo Núñez">
-<style>
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;font-size:17px}
-a{color:inherit}.w{max-width:1080px;margin:0 auto;padding:0 24px}
-.top{display:flex;align-items:center;gap:20px;padding:18px 0}.top b{margin-right:auto;font-size:19px}
-#lang{font:inherit;font-size:15px;background:none;border:1px solid currentColor;color:inherit;border-radius:6px;padding:7px 14px;cursor:pointer}
-.btn{display:inline-block;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:6px}
-:focus-visible{outline:3px solid #2b7fff;outline-offset:2px}
-h1,h2{line-height:1.08;text-wrap:balance}
-.note{font-size:14px;padding:22px 0}
-
-body{background:#fff;color:#1b1b1f}h1{font-size:clamp(34px,5vw,54px);font-weight:750;letter-spacing:-.03em;max-width:18ch;margin-top:40px}
-.in{font-size:19px;margin:18px 0 44px;max-width:56ch}.c{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.c a{text-decoration:none}.c img{width:100%;height:auto;display:block;border:1px solid #d9d9de;border-radius:6px}.c h2{font-size:20px;margin:14px 0 0}
-.c a:hover h2{text-decoration:underline}.g{margin:48px 0 10px}@media(max-width:760px){.c{grid-template-columns:1fr}}
-</style>
-</head>
-<body>
-<div class="w"><div class="top"><b>Enzo Núñez</b><button id="lang">English</button></div>
-<h1 data-en="Simple websites for local businesses">Páginas web simples para negocios locales</h1><p class="in" data-en="Three sample sites in Spanish and English. They work on phones, load fast and take customers straight to contacting you.">Tres sitios de muestra, en español e inglés. Se ven bien en el celular, cargan rápido y llevan al cliente directo a escribirle.</p>
-<div class="c"><a href="auto-repair.html"><img src="screenshots/auto-repair.png" alt="" width="1280" height="800"><h2 data-en="Auto repair shop">Taller mecánico</h2></a><a href="barbershop.html"><img src="screenshots/barbershop.png" alt="" width="1280" height="800"><h2 data-en="Barbershop">Barbería</h2></a><a href="landscaping.html"><img src="screenshots/landscaping.png" alt="" width="1280" height="800"><h2 data-en="Landscaping company">Jardinería</h2></a></div><p class="g"><a href="https://github.com/nuezenzo">github.com/nuezenzo</a></p><p class="note" data-en="The businesses, prices and details in these samples are fictional.">Los negocios, precios y datos de estas muestras son ficticios.</p></div>
-<script>
-const btn=document.getElementById('lang');
-function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.es??=e.textContent;e.textContent=e.dataset[l]});btn.textContent=l==='es'?'English':'Español';}
-btn.onclick=()=>setLang(document.documentElement.lang==='es'?'en':'es');
-if(new URLSearchParams(location.search).get('lang')==='en')setLang('en');
-</script>
-</body>
-</html>
+<meta name="description" content="Páginas web para talleres, barberías y otros negocios locales, en español e inglés.">
+<link rel="stylesheet" href="css/fonts-marsden.css"><link rel="stylesheet" href="css/home.css"></head>
+<body><header class="w bar"><b>Enzo Núñez</b><a href="https://github.com/nuezenzo">GitHub</a><button class="lang" type="button">English</button></header>
+<main class="w"><h1 data-en="Websites for businesses that live on phone calls">Páginas web para negocios que viven de que los llamen</h1>
+<p class="lead" data-en="I make Spanish and English sites for repair shops, barbers, landscapers and other local businesses. Here are three samples you can open and try.">Hago sitios en español e inglés para talleres, barberías, jardineros y otros negocios locales. Aquí hay tres muestras que puede abrir y probar.</p>
+<div class="cases"><a class="case reveal" href="auto-repair.html"><img src="screenshots/auto-repair.jpg" width="1550" height="765" alt="Rivera Auto Repair"><div><h2 data-en="Auto repair shop">Taller mecánico</h2><p data-en="Services with times, clear steps and a form that writes the WhatsApp message for the customer.">Servicios con tiempos, pasos claros y un formulario que escribe el mensaje de WhatsApp por el cliente.</p><span class="go"><span data-en="Open the site">Ver la página</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="case reveal" href="barbershop.html"><img src="screenshots/barbershop.jpg" width="1550" height="765" alt="Esquina Norte"><div><h2 data-en="Barbershop">Barbería</h2><p data-en="Price list, gallery and booking. It shows whether the shop is open right now.">Lista de precios, galería y reserva. Muestra si la barbería está abierta en este momento.</p><span class="go"><span data-en="Open the site">Ver la página</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a><a class="case reveal" href="landscaping.html"><img src="screenshots/landscaping.jpg" width="1550" height="765" alt="Verde Sur"><div><h2 data-en="Landscaping">Jardinería</h2><p data-en="Work shown with large photos, and an estimate request in under a minute.">Trabajos con fotos grandes y un pedido de presupuesto en menos de un minuto.</p><span class="go"><span data-en="Open the site">Ver la página</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a></div>
+<section class="how"><h2 data-en="How it works">Cómo trabajamos</h2><ol><li><h3 data-en="You tell me about your business">Me cuenta de su negocio</h3><p data-en="Services, hours, photos and phone number. WhatsApp is fine.">Servicios, horario, fotos y teléfono. Por WhatsApp está bien.</p></li><li><h3 data-en="I build the site">Armo la página</h3><p data-en="You try it on your phone and tell me what to change.">La revisa funcionando en su celular y me pide los cambios.</p></li><li><h3 data-en="It goes live in your name">Queda a su nombre</h3><p data-en="You own the domain and the account. There is no monthly fee.">El dominio y la cuenta son suyos. No paga mensualidad.</p></li></ol></section></main>
+<footer class="w"><span data-en="The sample businesses are fictional. Base designs by &lt;a href=&quot;https://github.com/mikesmithdesign&quot;&gt;Mike Smith Design&lt;/a&gt;, adapted by Enzo Núñez. Photos: Unsplash.">Los negocios de las muestras son ficticios. Diseños base de <a href="https://github.com/mikesmithdesign">Mike Smith Design</a>, adaptados por Enzo Núñez. Fotos: Unsplash.</span></footer>
+<script src="js/site.js?v=2"></script></body></html>
